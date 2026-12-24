@@ -18,8 +18,8 @@
   - [Components](#components)
 - [Layers](#layers)
   - [0. Base](#0-base)
-  - [1. Arrow](#1-arrow)
-  - [2. Symbol](#2-symbol)
+  - [1. Symbol](#1-symbol)
+  - [2. Arrow](#2-arrow)
   - [3. Util](#3-util)
   - [4. Number](#4-number)
   - [5. Boot](#5-boot)
@@ -81,9 +81,9 @@
   <img src="/assets/base-thumb.png" alt="base-thumb.png" height="128px"/>
 </p>
 
-### 1. Arrow
+### 1. Symbol
 
-### 2. Symbol
+### 2. Arrow
 
 ### 3. Util
 
