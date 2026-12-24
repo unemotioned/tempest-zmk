@@ -146,40 +146,46 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp B &kp L &kp A &kp C &kp K &kp E &kp A &kp G &kp L &kp E &kp N1 &kp N0 &kp AT &kp I &kp C &kp L &kp O &kp U &kp D &kp DOT &kp C &kp O &kp M>;
+            wait-ms = <1>;
+            tap-ms = <1>;
         };
 
         my_alias: my_alias {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp LS(U) &kp N &kp LS(E) &kp M &kp O &kp T &kp I &kp O &kp N &kp E &kp LS(D)>;
-        };
-
-        // Change YouTube playback speed after entering input mode of Vimium
-
-        youtube_speed_down: youtube_speed_down {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp I &kp LT &kp LT &kp LT &kp LT &kp ESC>;
-        };
-
-        youtube_speed_up: youtube_speed_up {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp I &kp GT &kp GT &kp GT &kp GT &kp ESC>;
-        };
-
-        center_window: center_window {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp RSHFT &kp RSHFT &kp RSHFT>;
-            label = "CENTER_WINDOW";
+            wait-ms = <1>;
+            tap-ms = <1>;
         };
 
         syusyuk: syusyuk {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp T &kp B &kp T &kp B &kp R>;
-            label = "SYUSYUK";
+            wait-ms = <1>;
+            tap-ms = <1>;
+        };
+
+        center_window: center_window {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp RSHFT &kp RSHFT &kp RSHFT>;
+        };
+
+        youtube_speed_down: youtube_speed_down {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp I &kp LT &kp LT &kp LT &kp LT &kp ESC>;
+            wait-ms = <1>;
+            tap-ms = <1>;
+        };
+
+        youtube_speed_up: youtube_speed_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp I &kp GT &kp GT &kp GT &kp GT &kp ESC>;
+            wait-ms = <1>;
+            tap-ms = <1>;
         };
     };
 
